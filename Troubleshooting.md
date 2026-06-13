@@ -82,3 +82,5 @@ Re-open the **[Examples level](Quick-Start-Examples-Level)** — if the bundled
 examples work and your mesh doesn't, the difference is almost always (a) the
 Default Mesh Deformer isn't set, or (b) your material isn't reading the right
 vertex-color channel.
+
+Send me a DM somewhere!

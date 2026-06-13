@@ -34,7 +34,9 @@ Step 2.
 
 ---
 
-## Step 2 — Swap in the TensionFX skin material functions
+## Step 2 — 5.6, 5.7, swap in the TensionFX skin material functions
+
+> 5.4, 5.5 will require your own implementation at this time.
 
 The MetaHuman skin material reads the vertex colors through four material functions.
 TensionFX provides replacements in
@@ -52,7 +54,7 @@ have to rewire anything.
 
 ### Swap using "Replace References" (keeps all connections)
 
-> ⚠️ This modifies your MetaHuman's skin materials. Consider backing up the four
+> ⚠️ This modifies your MetaHuman's Common defaults. Consider backing up the four
 > originals (copy them to a `Backup/` folder) before you start.
 
 1. In your MetaHuman's skin material-function folder, find the four `MF_skin_*`

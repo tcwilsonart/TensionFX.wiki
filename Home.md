@@ -49,6 +49,14 @@ From there it's just material math — drive roughness, albedo, normals, etc.
 
 ---
 
+## Compatibility
+
+Built and verified on **UE 5.4, 5.5, 5.6, 5.7** (PC / DirectX 12, Shader Model 6).
+
+Requires the **Deformer Graph** plugin
+
+---
+
 ## Start here
 
 1. **[Installation & Setup](Installation-and-Setup)** — add it from Fab, enable the
@@ -63,10 +71,4 @@ From there it's just material math — drive roughness, albedo, normals, etc.
 6. **[How It Works](How-It-Works)** — what's inside the Deformer Graphs.
 7. **[Troubleshooting & Known Issues](Troubleshooting)** — the quirks and fixes.
 
----
 
-> **Compatibility:** Built and verified on **UE 5.7** (PC / DirectX 12, Shader Model 6).
-> Requires the **Deformer Graph** plugin (ships with the engine — see
-> [Installation & Setup](Installation-and-Setup)).
-
-**Questions?** Reach out to **fab@tylerwilson.art**.

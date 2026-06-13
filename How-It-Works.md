@@ -101,13 +101,5 @@ tangent-recompute responsibility to it).
 
 ---
 
-## Engine notes
-
-- Built and verified on **UE 5.7** (PC / DX12 / SM6).
-- The Deformer Graph feature is still maturing in the engine; node layouts can
-  shift between engine versions.
-
----
-
 Back to: **[Use it on your own mesh](Your-Own-Mesh)** ·
 **[MetaHumans](MetaHumans)** · **[Troubleshooting](Troubleshooting)**
