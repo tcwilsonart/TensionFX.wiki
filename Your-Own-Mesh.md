@@ -22,7 +22,7 @@ The Deformer Graph is what measures stretch/squash and writes it into the mesh's
    - **`DG_TensionFX_Morph_and_MLDeformers`** — if your mesh is driven by morph
      targets or an ML Deformer.
 
-![Default Mesh Deformer setting](images/default-mesh-deformer.png)
+<img src="images/default-mesh-deformer.png" width="600" alt="Default Mesh Deformer setting">
 
 That's it for the data. With the deformer assigned, the mesh now writes live
 stretch/squash into its vertex colors every frame. You can preview the raw vertex

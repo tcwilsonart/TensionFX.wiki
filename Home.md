@@ -7,7 +7,8 @@ TensionFX measures how much your mesh is **stretching** or **squashing**
 they can react: wrinkles, blush, roughness shifts, color changes, detail normals,
 whatever you wire up.
 
-![Worm squash/stretch demo](images/hero.gif)
+[![Worm squash/stretch demo](images/tensionfx_thumb.png)](https://youtu.be/EXpWixFM27E)
+Watch a trailer / tutorial here: [TensionFX - Real-Time Strain Maps in Unreal Engine -- Trailer & Tutorial](https://youtu.be/EXpWixFM27E)
 
 ---
 
@@ -35,6 +36,10 @@ No rigging of individual expressions. If the mesh deforms, TensionFX sees it.
 
 > Alembic / geometry caches are **not** supported — they ship pre-animated, with no
 > rest pose for the solver to compare against.
+
+## Where to get it
+
+Currently only available in the Fab Marketplace: [TensionFX - Live Strain Maps](https://www.fab.com/listings/587d8a46-7159-4c90-8348-3172a56fbabc)
 
 ## How you read it in a material
 

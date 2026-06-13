@@ -26,7 +26,7 @@ MetaHumans need a bit more setup than a plain mesh, for two reasons:
 2. Open the MetaHuman's **face** skeletal mesh → set **Default Mesh Deformer** to
    **`DG_TensionFX_MetaHuman_Head`**.
 
-![Assign body and head deformers](images/mh-deformers.png)
+<img src="images/mh-deformers.png" width="900" alt="Assign body and head deformers">
 
 With these assigned, TensionFX is already writing the vertex colors (stretch to Red,
 squash to Alpha). Nothing visible changes yet — the materials don't read it until
@@ -83,7 +83,7 @@ their compressed/stretched multipliers.
 Turn up **Compressed Strength** and **Stretched Strength**, and turn on **Preview
 Color Blend** to confirm it's reading.
 
-![Tension Solver params on a MetaHuman skin MI](images/mh-skin-params.png)
+<img src="images/mh-skin-params.png" width="1000" alt="Tension Solver params on a MetaHuman skin MI">
 
 > **First-time refresh.** Right after the function swap, the skin material instance
 > may not pick up the new functions until it recompiles. Toggle any material switch

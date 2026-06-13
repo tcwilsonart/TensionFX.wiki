@@ -19,7 +19,7 @@ ships *disabled by default*, so you have to turn it on once per project.
 3. Tick the checkbox to enable it.
 4. **Restart the editor** when prompted.
 
-![Enable the Deformer Graph plugin](images/enable-deformer-graph.png)
+<img src="images/enable-deformer-graph.png" width="1000" alt="Enable the Deformer Graph plugin">
 
 ---
 
