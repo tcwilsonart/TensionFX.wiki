@@ -34,7 +34,7 @@ Step 2.
 
 ---
 
-## Step 2 — 5.6, 5.7, swap in the TensionFX skin material functions
+## Step 2 — 5.6, 5.7, 5.8, swap in the TensionFX skin material functions
 
 > 5.4, 5.5 will require your own implementation at this time.
 

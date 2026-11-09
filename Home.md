@@ -56,7 +56,7 @@ From there it's just material math — drive roughness, albedo, normals, etc.
 
 ## Compatibility
 
-Built and verified on **UE 5.4, 5.5, 5.6, 5.7** (PC / DirectX 12, Shader Model 6).
+Built and verified on **UE 5.4, 5.5, 5.6, 5.7, 5.8** (PC / DirectX 12, Shader Model 6).
 
 Requires the **Deformer Graph** plugin
 
